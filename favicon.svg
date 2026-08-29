@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <style>
+      :root {
+        --bg: #18181B;
+        --fg: #FAFAFA;
+        --accent: #3B82F6;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #FAFAFA;
+          --fg: #09090B;
+          --accent: #2563EB;
+        }
+      }
+      .bg-rect { fill: var(--bg); }
+      .qr-path { fill: var(--fg); }
+      .qr-accent { fill: var(--accent); }
+    </style>
+  </defs>
+
+  <rect class="bg-rect" x="0" y="0" width="32" height="32" rx="7" />
+
+  <!-- QR Corners -->
+  <path class="qr-path" d="M 5 5 H 12 V 12 H 5 Z M 7 7 V 10 H 10 V 7 Z" />
+  <path class="qr-path" d="M 20 5 H 27 V 12 H 20 Z M 22 7 V 10 H 25 V 7 Z" />
+  <path class="qr-path" d="M 5 20 H 12 V 27 H 5 Z M 7 22 V 25 H 10 V 22 Z" />
+
+  <!-- Text / Scanner lines on Right/Bottom -->
+  <rect class="qr-accent" x="16" y="18" width="11" height="2" rx="1" />
+  <rect class="qr-accent" x="16" y="22" width="8" height="2" rx="1" />
+  <rect class="qr-accent" x="16" y="26" width="10" height="2" rx="1" />
+
+  <circle class="qr-path" cx="16" cy="9" r="1.5" />
+  <circle class="qr-path" cx="9" cy="16" r="1.5" />
+</svg>
